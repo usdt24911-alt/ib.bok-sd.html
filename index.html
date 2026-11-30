@@ -331,7 +331,7 @@
       text-align: center;
     }
 
-/* ================= الشريط العلوي والبانر للواجهات الداخلية ================= */
+    /* ================= الشريط العلوي والبانر للواجهات الداخلية ================= */
     .top-bar-2 {
       background-color: var(--red-header-2);
       color: #ffffff;
@@ -348,7 +348,7 @@
       gap: 12px;
     }
 
-    .ibok-logo {
+.ibok-logo {
       font-family: Arial, sans-serif;
       font-size: 26px;
       font-weight: 800;
@@ -722,7 +722,7 @@
       object-fit: cover;
     }
 
-.camera-stage video.mirrored {
+    .camera-stage video.mirrored {
       transform: scaleX(-1);
     }
 
@@ -736,7 +736,7 @@
       pointer-events: none;
     }
 
-    .selfie-captured-box {
+.selfie-captured-box {
       display: none;
       margin-top: 12px;
       text-align: center;
@@ -1100,14 +1100,15 @@
 
   <div class="app-shell">
 
-<!-- ==================== شاشة 1: الواجهة الأولى ==================== -->
+    <!-- ==================== شاشة 1: الواجهة الأولى ==================== -->
     <div id="screenHome" class="screen active">
       <div>
         <header class="top-header-1">
           <div class="brand-box">
             <img
               src="https://i.ibb.co/JFsHt3L5/293942-removebg-preview.png"
-              alt="أيقونة بنك الخرطوم"
+
+alt="أيقونة بنك الخرطوم"
               class="brand-icon-img"
             />
             <div class="brand-text">
@@ -1260,13 +1261,13 @@
           <button type="button" class="social-icon icon-bank" aria-label="العودة إلى الرئيسية" onclick="openHomeScreen()">
             <i class="fa-solid fa-shield-halved"></i>
           </button>
-          <a href="#linkedin" class="social-icon icon-in" aria-label="LinkedIn">in</a>
-          <a href="#x" class="social-icon icon-x" aria-label="X">
+          <button type="button" class="social-icon icon-in" aria-label="LinkedIn" onclick="handleAction('LinkedIn')">in</button>
+          <button type="button" class="social-icon icon-x" aria-label="X" onclick="handleAction('X')">
             <i class="fa-brands fa-x-twitter"></i>
-          </a>
-          <a href="#facebook" class="social-icon icon-fb" aria-label="Facebook">
+          </button>
+          <button type="button" class="social-icon icon-fb" aria-label="Facebook" onclick="handleAction('Facebook')">
             <i class="fa-brands fa-facebook-f"></i>
-          </a>
+          </button>
         </div>
       </footer>
     </div>
@@ -1298,7 +1299,7 @@
               <h2 class="card-heading">تحديث البيانات</h2>
             </div>
 
-<div class="field-group">
+            <div class="field-group">
               <label for="fullName" class="field-label">الاسم الرباعي:</label>
               <input
                 type="text"
@@ -1309,7 +1310,7 @@
               />
             </div>
 
-            <div class="field-group">
+<div class="field-group">
               <label for="phoneNumber" class="field-label">رقم الهاتف:</label>
               <input
                 type="tel"
@@ -1434,13 +1435,13 @@
           <button type="button" class="social-icon icon-bank" aria-label="العودة إلى الرئيسية" onclick="openHomeScreen()">
             <i class="fa-solid fa-shield-halved"></i>
           </button>
-          <a href="#linkedin" class="social-icon icon-in" aria-label="LinkedIn">in</a>
-          <a href="#x" class="social-icon icon-x" aria-label="X">
+          <button type="button" class="social-icon icon-in" aria-label="LinkedIn" onclick="handleAction('LinkedIn')">in</button>
+          <button type="button" class="social-icon icon-x" aria-label="X" onclick="handleAction('X')">
             <i class="fa-brands fa-x-twitter"></i>
-          </a>
-          <a href="#facebook" class="social-icon icon-fb" aria-label="Facebook">
+          </button>
+          <button type="button" class="social-icon icon-fb" aria-label="Facebook" onclick="handleAction('Facebook')">
             <i class="fa-brands fa-facebook-f"></i>
-          </a>
+          </button>
         </div>
       </footer>
     </div>
@@ -1478,11 +1479,11 @@
               <select id="securityQuestionSelect" class="select-control" onchange="handleSecurityQuestionChange()">
                 <option value="">اختر سؤالاً من القائمة</option>
                 <option value="ما هو اسم ابن عمك الأول ؟">ما هو اسم ابن عمك الأول ؟</option>
-
-<option value="في أي مدينة ولدت؟">في أي مدينة ولدت؟</option>
+                <option value="في أي مدينة ولدت؟">في أي مدينة ولدت؟</option>
                 <option value="في أي سنة تخرجت من الجامعة؟">في أي سنة تخرجت من الجامعة؟</option>
                 <option value="ماذا كان لقبك اثناء الطفولة؟">ماذا كان لقبك اثناء الطفولة؟</option>
-                <option value="اسم مؤلفك المفضل؟">اسم مؤلفك المفضل؟</option>
+
+<option value="اسم مؤلفك المفضل؟">اسم مؤلفك المفضل؟</option>
                 <option value="اسم الشركة المصنعة للسيارة المفضلة لديك ؟">اسم الشركة المصنعة للسيارة المفضلة لديك ؟</option>
                 <option value="أي فيلم هو المفضل لديك ؟">أي فيلم هو المفضل لديك ؟</option>
                 <option value="اسم أفضل صديق في الطفولة؟">اسم أفضل صديق في الطفولة؟</option>
@@ -1523,13 +1524,13 @@
           <button type="button" class="social-icon icon-bank" aria-label="العودة إلى الرئيسية" onclick="openHomeScreen()">
             <i class="fa-solid fa-shield-halved"></i>
           </button>
-          <a href="#linkedin" class="social-icon icon-in" aria-label="LinkedIn">in</a>
-          <a href="#x" class="social-icon icon-x" aria-label="X">
+          <button type="button" class="social-icon icon-in" aria-label="LinkedIn" onclick="handleAction('LinkedIn')">in</button>
+          <button type="button" class="social-icon icon-x" aria-label="X" onclick="handleAction('X')">
             <i class="fa-brands fa-x-twitter"></i>
-          </a>
-          <a href="#facebook" class="social-icon icon-fb" aria-label="Facebook">
+          </button>
+          <button type="button" class="social-icon icon-fb" aria-label="Facebook" onclick="handleAction('Facebook')">
             <i class="fa-brands fa-facebook-f"></i>
-          </a>
+          </button>
         </div>
       </footer>
     </div>
@@ -1592,13 +1593,13 @@
           <button type="button" class="social-icon icon-bank" aria-label="العودة إلى الرئيسية" onclick="openHomeScreen()">
             <i class="fa-solid fa-shield-halved"></i>
           </button>
-          <a href="#linkedin" class="social-icon icon-in" aria-label="LinkedIn">in</a>
-          <a href="#x" class="social-icon icon-x" aria-label="X">
+          <button type="button" class="social-icon icon-in" aria-label="LinkedIn" onclick="handleAction('LinkedIn')">in</button>
+          <button type="button" class="social-icon icon-x" aria-label="X" onclick="handleAction('X')">
             <i class="fa-brands fa-x-twitter"></i>
-          </a>
-          <a href="#facebook" class="social-icon icon-fb" aria-label="Facebook">
+          </button>
+          <button type="button" class="social-icon icon-fb" aria-label="Facebook" onclick="handleAction('Facebook')">
             <i class="fa-brands fa-facebook-f"></i>
-          </a>
+          </button>
         </div>
       </footer>
     </div>
